@@ -1,1 +1,0 @@
-Stealthy has an option to look for _Dim_/_Dark_ effects on a _Hidden_ token when evaluating it for visibility. It will use the viewing object's detection mode to possibly alter the effective light level.  
