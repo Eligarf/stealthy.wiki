@@ -8,3 +8,5 @@ There are three phases of work:
     - One possibility will be to cache the passive perception state at the start of the perception update for a passive observer by rolling a dummy perception test and looking at the advantage/disadvantage flags in the result.
     - Have to figure out how to add flags to the viewing config that is sent around through the subsequent visibility tests
 - Remapping the dim/dark light level per viewer based on their viewing mode. After the light level is remapped, _Hidden_ objects in _Dark_ get rejected and objects in _Dim_ are tested against using disadvantaged perception.
+
+_Dim_ implies _Lightly Obscured_ status, but I don't want to just switch the language over to that because there are sources of obscuration that have nothing to do with lighting, and I don't want Stealthy incorrectly removing or ignoring those. You are free, of course, to change the label names as you see fit for your game and group requirements; see [[Localization]].
