@@ -1,3 +1,5 @@
+# Dim/Dark labels don't affect non-hidden visibility in Stealthy!
+
 This applies only to D&D 5e at the moment
 
 There are three phases of work:
