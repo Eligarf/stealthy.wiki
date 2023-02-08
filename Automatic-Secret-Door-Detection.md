@@ -1,3 +1,0 @@
-Enabling this feature required me to patch some of the internal wall/door control functions, but now there is a side-effect where door controls no longer refresh. I'm guessing this has something to do with the combination of the way libWrapper injects the wrapped calls, using an OVERRIDE function, and class extensions on the functions I've patched.
-
-This bug appears even if I simply duplicate the contents of the patched function into my patching function, so removing the GM check isn't the issue. 
