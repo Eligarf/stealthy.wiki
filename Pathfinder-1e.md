@@ -13,4 +13,16 @@ controlled.forEach(token => {
   }
 });
 ```
-*Remove Spot is the same with a 'stealthy.spot.label' substitution*
+
+'Remove Spot' Script Macro:
+```
+const controlled = canvas.tokens.controlled;
+const label = game.i18n.localize('stealthy.spot.label');
+controlled.forEach(token => {
+  const actor = token.actor;
+  const effects = actor.effects.filter(e => e.label === label).map(e => e.id);
+  if (effects.length > 0) {
+    actor.deleteEmbeddedDocuments('ActiveEffect', effects);
+  }
+});
+```
