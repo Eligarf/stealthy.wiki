@@ -1,8 +1,3 @@
-### Umbral Sight affects darkvision
-Characters with Umbral Sight will no longer be visible to the Darkvision mode, but they can still be seen if Basic Vision can see them. The GM has the option to disable this for friendly token visibility tests. Any amount of light that shows up on a non-hidden token with Umbral Sight, even if it is just a sliver, will render that token visible in Foundry, just as it would with any other token.
-
-![umbral-sight](https://user-images.githubusercontent.com/16523503/209987083-487aee33-b75e-452f-9433-7302ffdaeab3.gif)
-
 ### Spot details
 - Stealthy's default Spot effect has a one turn/six second duration. This isn't from RAW, but is an approximation I've chosen that seems to work well in my games.
   - This may be renamed to 'Searching' in the future, GMs are free to rename it now.
@@ -14,3 +9,5 @@ D&D 5E treats skill contest ties as preserving the status quo, so use of passive
 ### Lighting effects
 See [[Token Lighting|Token Lighting]]
 
+### Umbral Sight is deprecated
+Use the vision5e module for this
